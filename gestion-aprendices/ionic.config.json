@@ -1,0 +1,7 @@
+{
+  "name": "gestion-aprendices",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

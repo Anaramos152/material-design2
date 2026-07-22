@@ -1,0 +1,138 @@
+<ion-header>
+  <ion-toolbar color="primary">
+
+    <ion-buttons slot="start">
+      <ion-menu-button menu="main-menu"></ion-menu-button>
+    </ion-buttons>
+
+    <ion-title>Lista de Aprendices</ion-title>
+
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <!-- Buscador -->
+
+  <ion-searchbar
+    placeholder="Buscar aprendiz..."
+    [(ngModel)]="buscador"
+    animated="true"
+    show-clear-button="focus">
+  </ion-searchbar>
+
+  <!-- Lista de aprendices -->
+
+  <ion-card
+    class="card-aprendiz"
+    *ngFor="let aprendiz of aprendices">
+
+    <ion-card-content>
+
+      <div class="aprendiz">
+
+        <!-- Avatar -->
+
+        <div
+          class="avatar"
+          [ngClass]="aprendiz.color">
+
+          {{ aprendiz.iniciales }}
+
+        </div>
+
+        <!-- Información -->
+
+        <div class="info">
+
+          <h2>{{ aprendiz.nombre }}</h2>
+
+          <p>{{ aprendiz.correo }}</p>
+
+        </div>
+
+        <!-- Estado -->
+
+        <div
+          class="estado"
+          [class.inactivo]="aprendiz.estado === 'Inactivo'">
+
+          {{ aprendiz.estado }}
+
+        </div>
+
+      </div>
+
+    </ion-card-content>
+
+  </ion-card>
+
+  <!-- Botón flotante -->
+
+  <ion-fab
+    vertical="bottom"
+    horizontal="end"
+    slot="fixed">
+
+    <ion-fab-button
+      color="primary"
+      routerLink="/registro">
+
+      <ion-icon
+        name="add-outline">
+      </ion-icon>
+
+    </ion-fab-button>
+
+  </ion-fab>
+
+</ion-content>
+
+<!-- Footer -->
+
+<ion-footer>
+
+  <ion-toolbar>
+
+    <ion-buttons class="bottom-menu">
+
+      <ion-button routerLink="/inicio">
+        <ion-icon
+          slot="icon-only"
+          name="home-outline">
+        </ion-icon>
+      </ion-button>
+
+      <ion-button routerLink="/registro">
+        <ion-icon
+          slot="icon-only"
+          name="person-add-outline">
+        </ion-icon>
+      </ion-button>
+
+      <ion-button routerLink="/aprendices">
+        <ion-icon
+          slot="icon-only"
+          name="people-outline">
+        </ion-icon>
+      </ion-button>
+
+      <ion-button routerLink="/reportes">
+        <ion-icon
+          slot="icon-only"
+          name="bar-chart-outline">
+        </ion-icon>
+      </ion-button>
+
+      <ion-button routerLink="/perfil">
+        <ion-icon
+          slot="icon-only"
+          name="person-circle-outline">
+        </ion-icon>
+      </ion-button>
+
+    </ion-buttons>
+
+  </ion-toolbar>
+
+</ion-footer>

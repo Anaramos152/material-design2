@@ -1,0 +1,78 @@
+.perfil-menu{
+
+  height: 180px;
+
+  background: linear-gradient(
+    180deg,
+    #1976d2,
+    #1565c0
+  );
+
+  color:white;
+
+  padding:25px;
+
+}
+
+
+.avatar ion-icon{
+
+  font-size:70px;
+
+  color:white;
+
+}
+
+
+.perfil-menu h2{
+
+  margin:5px 0 0;
+
+  font-size:18px;
+
+}
+
+
+.perfil-menu p{
+
+  margin:0;
+
+  font-size:13px;
+
+  opacity:0.9;
+
+}
+
+
+
+ion-item{
+
+  --padding-start:20px;
+
+  margin-top:5px;
+
+}
+
+
+ion-icon{
+
+  font-size:22px;
+
+  color:#555;
+
+}
+
+
+ion-label{
+
+  font-size:15px;
+
+}
+
+
+
+ion-item-divider{
+
+  margin-top:15px;
+
+}

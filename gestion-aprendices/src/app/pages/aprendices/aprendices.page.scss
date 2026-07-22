@@ -1,0 +1,240 @@
+/* ===========================
+   FONDO
+=========================== */
+
+ion-content {
+  --background: #f5f7fb;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+ion-toolbar {
+  --background: #1976D2;
+  --color: white;
+}
+
+/* ===========================
+   BUSCADOR
+=========================== */
+
+ion-searchbar {
+
+  --background: white;
+
+  --border-radius: 15px;
+
+  --box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
+
+  margin-bottom: 18px;
+
+}
+
+/* ===========================
+   TARJETAS
+=========================== */
+
+.card-aprendiz {
+
+  margin-bottom: 15px;
+
+  border-radius: 18px;
+
+  box-shadow: 0 5px 18px rgba(0, 0, 0, .08);
+
+  transition: .3s;
+
+}
+
+.card-aprendiz:hover {
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 22px rgba(0,0,0,.15);
+
+}
+
+/* ===========================
+   CONTENIDO
+=========================== */
+
+.aprendiz {
+
+  display: flex;
+
+  align-items: center;
+
+}
+
+/* ===========================
+   AVATAR
+=========================== */
+
+.avatar {
+
+  width: 60px;
+
+  height: 60px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  color: white;
+
+  font-size: 20px;
+
+  font-weight: bold;
+
+  margin-right: 18px;
+
+  flex-shrink: 0;
+
+}
+
+.azul {
+  background: #1976D2;
+}
+
+.verde {
+  background: #43A047;
+}
+
+.morado {
+  background: #8E24AA;
+}
+
+/* ===========================
+   INFORMACIÓN
+=========================== */
+
+.info {
+
+  flex: 1;
+
+}
+
+.info h2 {
+
+  margin: 0;
+
+  font-size: 18px;
+
+  color: #222;
+
+  font-weight: 600;
+
+}
+
+.info p {
+
+  margin-top: 6px;
+
+  color: #757575;
+
+  font-size: 14px;
+
+}
+
+/* ===========================
+   ESTADO
+=========================== */
+
+.estado {
+
+  background: #E8F5E9;
+
+  color: #2E7D32;
+
+  padding: 7px 15px;
+
+  border-radius: 20px;
+
+  font-size: 13px;
+
+  font-weight: bold;
+
+}
+
+.estado.inactivo {
+
+  background: #FFEBEE;
+
+  color: #C62828;
+
+}
+
+/* ===========================
+   BOTÓN FLOTANTE
+=========================== */
+
+ion-fab-button {
+
+  --background: #1976D2;
+
+  width: 60px;
+
+  height: 60px;
+
+  --box-shadow: 0 8px 18px rgba(25,118,210,.40);
+
+}
+
+ion-fab-button ion-icon {
+
+  font-size: 28px;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+ion-footer {
+
+  box-shadow: 0 -4px 15px rgba(0,0,0,.10);
+
+}
+
+ion-footer ion-toolbar {
+
+  --background: white;
+
+}
+
+.bottom-menu {
+
+  display: flex;
+
+  justify-content: space-evenly;
+
+  align-items: center;
+
+  width: 100%;
+
+}
+
+.bottom-menu ion-button {
+
+  flex: 1;
+
+  color: #777;
+
+}
+
+.bottom-menu ion-button:hover {
+
+  color: #1976D2;
+
+}
+
+.bottom-menu ion-icon {
+
+  font-size: 28px;
+
+}

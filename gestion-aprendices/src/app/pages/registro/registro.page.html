@@ -1,0 +1,180 @@
+<ion-header>
+  <ion-toolbar color="primary">
+
+    <ion-buttons slot="start">
+      <ion-menu-button menu="main-menu"></ion-menu-button>
+    </ion-buttons>
+
+    <ion-title>Registro de Aprendiz</ion-title>
+
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-card>
+
+    <ion-card-header>
+
+      <ion-card-title>
+        Datos del Aprendiz
+      </ion-card-title>
+
+    </ion-card-header>
+
+    <ion-card-content>
+
+      <ion-item>
+        <ion-label position="stacked">Documento</ion-label>
+        <ion-input type="number"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="stacked">Nombres</ion-label>
+        <ion-input></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="stacked">Apellidos</ion-label>
+        <ion-input></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="stacked">Correo Electrónico</ion-label>
+        <ion-input type="email"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="stacked">Teléfono</ion-label>
+        <ion-input type="tel"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="stacked">Programa</ion-label>
+        <ion-input value="ADSO"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="stacked">Número de Ficha</ion-label>
+        <ion-input type="number"></ion-input>
+      </ion-item>
+
+      <ion-item>
+
+        <ion-label position="stacked">
+          Jornada
+        </ion-label>
+
+        <ion-select placeholder="Seleccione">
+
+          <ion-select-option value="mañana">
+            Mañana
+          </ion-select-option>
+
+          <ion-select-option value="tarde">
+            Tarde
+          </ion-select-option>
+
+          <ion-select-option value="noche">
+            Noche
+          </ion-select-option>
+
+        </ion-select>
+
+      </ion-item>
+
+      <ion-item>
+
+        <ion-label position="stacked">
+          Estado
+        </ion-label>
+
+        <ion-select placeholder="Seleccione">
+
+          <ion-select-option value="activo">
+            Activo
+          </ion-select-option>
+
+          <ion-select-option value="inactivo">
+            Inactivo
+          </ion-select-option>
+
+        </ion-select>
+
+      </ion-item>
+
+      <div class="botones">
+
+        <ion-button
+          color="primary"
+          (click)="guardar()">
+
+          Guardar
+
+        </ion-button>
+
+        <ion-button
+          color="medium"
+          fill="outline"
+          (click)="limpiar()">
+
+          Limpiar
+
+        </ion-button>
+
+      </div>
+
+    </ion-card-content>
+
+  </ion-card>
+
+</ion-content>
+
+<!-- Footer -->
+
+<ion-footer>
+
+  <ion-toolbar>
+
+    <ion-buttons class="bottom-menu">
+
+      <ion-button routerLink="/inicio">
+        <ion-icon
+          slot="icon-only"
+          name="home-outline">
+        </ion-icon>
+      </ion-button>
+
+      <ion-button routerLink="/registro">
+        <ion-icon
+          slot="icon-only"
+          name="person-add-outline">
+        </ion-icon>
+      </ion-button>
+
+      <ion-button routerLink="/aprendices">
+        <ion-icon
+          slot="icon-only"
+          name="people-outline">
+        </ion-icon>
+      </ion-button>
+
+      <ion-button routerLink="/reportes">
+        <ion-icon
+          slot="icon-only"
+          name="bar-chart-outline">
+        </ion-icon>
+      </ion-button>
+
+      <ion-button routerLink="/perfil">
+        <ion-icon
+          slot="icon-only"
+          name="person-circle-outline">
+        </ion-icon>
+      </ion-button>
+
+    </ion-buttons>
+
+  </ion-toolbar>
+
+</ion-footer>

@@ -1,0 +1,163 @@
+<ion-header>
+  <ion-toolbar color="primary">
+
+    <ion-buttons slot="start">
+      <ion-menu-button menu="main-menu"></ion-menu-button>
+    </ion-buttons>
+
+    <ion-title>Detalle del Aprendiz</ion-title>
+
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <!-- Tarjeta Principal -->
+
+  <ion-card class="perfil-card">
+
+    <ion-card-content>
+
+      <div class="perfil-header">
+
+        <div class="avatar">
+          JP
+        </div>
+
+        <div>
+
+          <h2>Juan Pérez</h2>
+
+          <span class="estado">
+            Activo
+          </span>
+
+        </div>
+
+      </div>
+
+      <hr>
+
+      <div class="dato">
+
+        <h4>Correo</h4>
+
+        <p>juan.perez@correo.com</p>
+
+      </div>
+
+      <div class="dato">
+
+        <h4>Teléfono</h4>
+
+        <p>300 987 6543</p>
+
+      </div>
+
+      <div class="dato">
+
+        <h4>Programa</h4>
+
+        <p>ADSO</p>
+
+      </div>
+
+      <div class="dato">
+
+        <h4>Fecha de ingreso</h4>
+
+        <p>15/01/2024</p>
+
+      </div>
+
+    </ion-card-content>
+
+  </ion-card>
+
+  <!-- Información adicional -->
+
+  <ion-card class="perfil-card">
+
+    <ion-card-content>
+
+      <h3>Información Adicional</h3>
+
+      <div class="dato">
+
+        <h4>Dirección</h4>
+
+        <p>Calle 10 # 20-30</p>
+
+      </div>
+
+      <div class="dato">
+
+        <h4>Ciudad</h4>
+
+        <p>Bogotá, Colombia</p>
+
+      </div>
+
+    </ion-card-content>
+
+  </ion-card>
+
+  <ion-button
+    expand="block"
+    color="primary"
+    class="btn-editar">
+
+    EDITAR
+
+  </ion-button>
+
+</ion-content>
+
+<!-- Footer -->
+
+<ion-footer>
+
+  <ion-toolbar>
+
+    <ion-buttons class="bottom-menu">
+
+      <ion-button routerLink="/inicio">
+        <ion-icon
+          slot="icon-only"
+          name="home-outline">
+        </ion-icon>
+      </ion-button>
+
+      <ion-button routerLink="/registro">
+        <ion-icon
+          slot="icon-only"
+          name="person-add-outline">
+        </ion-icon>
+      </ion-button>
+
+      <ion-button routerLink="/aprendices">
+        <ion-icon
+          slot="icon-only"
+          name="people-outline">
+        </ion-icon>
+      </ion-button>
+
+      <ion-button routerLink="/reportes">
+        <ion-icon
+          slot="icon-only"
+          name="bar-chart-outline">
+        </ion-icon>
+      </ion-button>
+
+      <ion-button routerLink="/perfil">
+        <ion-icon
+          slot="icon-only"
+          name="person-circle-outline">
+        </ion-icon>
+      </ion-button>
+
+    </ion-buttons>
+
+  </ion-toolbar>
+
+</ion-footer>

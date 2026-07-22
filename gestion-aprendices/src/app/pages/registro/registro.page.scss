@@ -1,0 +1,181 @@
+/* ===========================
+   FONDO
+=========================== */
+
+ion-content{
+  --background: #f5f7fb;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+ion-toolbar{
+  --background:#1976D2;
+  --color:white;
+}
+
+/* ===========================
+   TARJETA
+=========================== */
+
+ion-card{
+
+  max-width:700px;
+
+  margin:20px auto;
+
+  border-radius:20px;
+
+  box-shadow:0 6px 20px rgba(0,0,0,.12);
+
+  padding:10px;
+
+}
+
+/* ===========================
+   TITULO
+=========================== */
+
+ion-card-title{
+
+  text-align:center;
+
+  color:#1976D2;
+
+  font-size:24px;
+
+  font-weight:bold;
+
+}
+
+/* ===========================
+   CAMPOS
+=========================== */
+
+ion-item{
+
+  --background:#F8F9FA;
+
+  --border-radius:14px;
+
+  margin-bottom:14px;
+
+  --padding-start:12px;
+
+  --inner-padding-end:12px;
+
+}
+
+ion-item.item-has-focus{
+
+  border:2px solid #1976D2;
+
+}
+
+ion-label{
+
+  font-weight:600;
+
+  color:#555;
+
+}
+
+ion-input,
+ion-select{
+
+  font-size:15px;
+
+}
+
+/* ===========================
+   BOTONES
+=========================== */
+
+.botones{
+
+  display:flex;
+
+  justify-content:center;
+
+  gap:15px;
+
+  margin-top:25px;
+
+}
+
+.botones ion-button{
+
+  width:170px;
+
+  height:50px;
+
+  --border-radius:25px;
+
+  font-weight:bold;
+
+  font-size:16px;
+
+}
+
+.botones ion-button:first-child{
+
+  --background:#1976D2;
+
+}
+
+.botones ion-button:last-child{
+
+  --border-color:#1976D2;
+
+  color:#1976D2;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+ion-footer{
+
+  box-shadow:0 -5px 18px rgba(0,0,0,.12);
+
+}
+
+ion-footer ion-toolbar{
+
+  --background:white;
+
+}
+
+.bottom-menu{
+
+  display:flex;
+
+  justify-content:space-evenly;
+
+  align-items:center;
+
+  width:100%;
+
+}
+
+.bottom-menu ion-button{
+
+  flex:1;
+
+  color:#777;
+
+}
+
+.bottom-menu ion-button:hover{
+
+  color:#1976D2;
+
+}
+
+.bottom-menu ion-icon{
+
+  font-size:28px;
+
+}

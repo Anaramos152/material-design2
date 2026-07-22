@@ -1,0 +1,123 @@
+<ion-app>
+
+  <ion-menu 
+    side="start"
+    menuId="main-menu"
+    contentId="main-content"
+    type="overlay">
+
+    <ion-content>
+
+      <!-- Encabezado del usuario -->
+      <div class="perfil-menu">
+
+        <div class="avatar">
+          <ion-icon name="person-circle"></ion-icon>
+        </div>
+
+        <h2>Administrador</h2>
+        <p>admin@sistemadso.com</p>
+
+      </div>
+
+
+      <ion-list lines="none">
+
+
+        <!-- Opciones principales -->
+
+        <ion-menu-toggle auto-hide="true">
+
+
+          <ion-item routerLink="/inicio">
+            <ion-icon slot="start" name="home-outline"></ion-icon>
+            <ion-label>
+              Inicio
+            </ion-label>
+          </ion-item>
+
+
+          <ion-item routerLink="/aprendices">
+            <ion-icon slot="start" name="people-outline"></ion-icon>
+            <ion-label>
+              Aprendices
+            </ion-label>
+          </ion-item>
+
+
+
+          <ion-item routerLink="/registro">
+            <ion-icon slot="start" name="document-text-outline"></ion-icon>
+            <ion-label>
+              Registro
+            </ion-label>
+          </ion-item>
+
+
+
+          <ion-item routerLink="/reportes">
+            <ion-icon slot="start" name="bar-chart-outline"></ion-icon>
+            <ion-label>
+              Reportes
+            </ion-label>
+          </ion-item>
+
+
+
+          <ion-item routerLink="/perfil">
+            <ion-icon slot="start" name="person-outline"></ion-icon>
+            <ion-label>
+              Perfil
+            </ion-label>
+          </ion-item>
+
+
+        </ion-menu-toggle>
+
+
+
+        <!-- Separador -->
+
+        <ion-item-divider></ion-item-divider>
+
+
+
+        <!-- Configuración -->
+
+
+        <ion-menu-toggle auto-hide="true">
+
+
+          <ion-item>
+            <ion-icon slot="start" name="settings-outline"></ion-icon>
+            <ion-label>
+              Configuración
+            </ion-label>
+          </ion-item>
+
+
+
+          <ion-item>
+            <ion-icon slot="start" name="log-out-outline"></ion-icon>
+            <ion-label>
+              Cerrar Sesión
+            </ion-label>
+          </ion-item>
+
+
+        </ion-menu-toggle>
+
+
+      </ion-list>
+
+
+    </ion-content>
+
+
+  </ion-menu>
+
+
+  <ion-router-outlet id="main-content"></ion-router-outlet>
+
+
+</ion-app>

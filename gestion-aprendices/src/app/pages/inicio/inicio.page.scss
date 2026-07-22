@@ -1,0 +1,174 @@
+ion-content {
+  --background: linear-gradient(
+    180deg,
+    #E3F2FD 0%,
+    #F5F9FF 35%,
+    #FFFFFF 100%
+  );
+}
+
+/* ========================= */
+/* TARJETA PRINCIPAL */
+/* ========================= */
+
+.card-bienvenida {
+  text-align: center;
+  border-radius: 22px;
+  overflow: hidden;
+  margin: 18px;
+  padding: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0,0,0,.12);
+}
+
+.imagen-bienvenida {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 25px auto 15px;
+  box-shadow: 0 5px 20px rgba(25,118,210,.25);
+}
+
+ion-card-title {
+  font-size: 28px;
+  color: #1976D2;
+  font-weight: bold;
+}
+
+.card-bienvenida p {
+  color: #666;
+  font-size: 16px;
+}
+
+/* ========================= */
+/* TARJETA INFORMACIÓN */
+/* ========================= */
+
+.card-info {
+  margin: 18px;
+  border-radius: 22px;
+  background: white;
+  box-shadow: 0 8px 24px rgba(0,0,0,.08);
+}
+
+.info-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.info-header ion-icon {
+  font-size: 30px;
+}
+
+.info-header h3 {
+  margin: 0;
+  color: #1976D2;
+  font-size: 22px;
+}
+
+.card-info p {
+  text-align: justify;
+  color: #666;
+  line-height: 1.7;
+}
+
+/* ========================= */
+/* BOTÓN */
+/* ========================= */
+
+.btn-ingresar {
+
+  margin: 25px 20px;
+
+  height: 55px;
+
+  --background: #1976D2;
+
+  --border-radius: 30px;
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  text-transform: none;
+
+  letter-spacing: .5px;
+
+  box-shadow: 0 8px 20px rgba(25,118,210,.35);
+
+}
+
+/* ========================= */
+/* REGISTRO */
+/* ========================= */
+
+.texto-registro {
+
+  margin-top: 20px;
+
+  text-align: center;
+
+}
+
+.link-registro {
+
+  color: #1976D2;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+}
+
+.link-registro:hover {
+
+  text-decoration: underline;
+
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+ion-footer {
+
+  box-shadow: 0 -5px 18px rgba(0,0,0,.12);
+
+}
+
+.bottom-menu {
+
+  display: flex;
+
+  justify-content: space-around;
+
+  width: 100%;
+
+}
+
+.bottom-menu ion-button {
+
+  flex-direction: column;
+
+  color: #777;
+
+  height: 60px;
+
+}
+
+.bottom-menu ion-button ion-icon {
+
+  font-size: 28px;
+
+}
+
+.bottom-menu ion-button:hover {
+
+  color: #1976D2;
+
+}
